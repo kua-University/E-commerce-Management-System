@@ -1,11 +1,14 @@
 # E-commerce-Management-System
-Project Description
+1,Project Description
+
 An online shopping platform that allows customers to create accounts, browse available products, search for items, manage shopping carts and place orders conveniently.
 
-Project Objectives
+2,Project Objectives
+
 Understand the principles of Agile methodology. Prioritize Project requirements. Break user stories into smaller tasks. Estimate and assign tasks to team members. Use an Agile task board to track project progress.
 
-Project Features
+3,Project Features
+
 User registration and login. Product listing. Product search. Shopping cart functionality. Order placement. Order confirmation.
 
 Development Methodology
