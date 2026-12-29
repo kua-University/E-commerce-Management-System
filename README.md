@@ -1,1 +1,22 @@
 # E-commerce-Management-System
+Project Description
+An online shopping platform that allows customers to create accounts, browse available products, search for items, manage shopping carts and place orders conveniently.
+
+Project Objectives
+Understand the principles of Agile methodology. Prioritize Project requirements. Break user stories into smaller tasks. Estimate and assign tasks to team members. Use an Agile task board to track project progress.
+
+Project Features
+User registration and login. Product listing. Product search. Shopping cart functionality. Order placement. Order confirmation.
+
+Development Methodology
+The team will follow the Agile Scrum framework to organize development into Sprints, define requirements through user stories, manage tasks using a Product Backlog, track progress through GitHub task boards, and evaluate work through Sprint Reviews and Retrospectives.
+
+Scrum Team Organization
+Product Owner Name: Hilina Tesfaye GitHub Username: Hilina-te Scrum Master Name: Lensa Dugassa GitHub Username: lensadugassa
+
+Development Team 1 Name: Haileamlak Basha GitHub Username:haileamlakbasha-ai Name: Ethanim Fikru GitHub Username: ethanimdev
+
+Development Team 2 Name: Eldana Mekbib GitHub Username: eldanamekbib27 Name: Elshaday Samuel GitHub Username:
+
+Tools and Technologies
+Backlog To Do In Progress Done
